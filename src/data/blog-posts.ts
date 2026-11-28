@@ -117,7 +117,7 @@ export const blogPostsHi: BlogPost[] = [
     alt: 'कासगंज — eDistrict आवेदन निपटान, अक्टूबर 2026 (उदाहरण चित्र)',
     tag: 'खबर · 6 नवंबर 2026',
     date: '6 नवंबर 2026',
-    title: 'कासगंज ने अक्टूबर 2026 में 97.2% eDistrict आवेदन निपटाए — यूपी में पहले नंबर पर',
+    title: 'कासगंज ने अक्टूबर 2026 में 97.2% eDistrict आवेदनों का समयबद्ध निपटान किया — यूपी में पहले नंबर पर',
     excerpt: 'अक्टूबर 2026 में कासगंज जिला पूरे यूपी में पहले नंबर पर रहा — 97.20% आवेदन निपटाए। बाक़ी 2.8% क्यों रह गए, और अपना फॉर्म खारिज होने से कैसे बचाएं।',
   },
 ];
@@ -228,7 +228,7 @@ export const blogPostsEn: BlogPost[] = [
     alt: 'Kasganj district topping Uttar Pradesh in eDistrict certificate clearance (example illustration)',
     tag: 'News · 6 November 2026',
     date: '6 November 2026',
-    title: 'Kasganj Cleared 97.2% of eDistrict Applications in October 2026 — First in UP',
+    title: 'Kasganj Disposed of 97.2% of eDistrict Applications on Time in October 2026 — First in UP',
     excerpt: 'In October 2026, Kasganj district ranked first across UP — 97.20% of applications cleared. Why the remaining 2.8% were left, and how to keep your own form from being rejected.',
   },
 ];
