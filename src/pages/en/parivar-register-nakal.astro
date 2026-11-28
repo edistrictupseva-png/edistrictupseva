@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 const faqs = [
   { q: 'What is a Parivar Register Nakal?', a: 'It is a certified copy (nakal) of your family\'s entry in the Parivar Register — the family register maintained by the Gram Panchayat for every household in the village. The copy carries the names, ages and relationships of family members as recorded by the Panchayat, and is issued with the signature and seal of the Panchayat Secretary.' },
   { q: 'Is the Parivar Register the same as the UP Family ID?', a: 'No, they are completely different. The Parivar Register is an old Panchayat-level record of who belongs to a household. The UP Family ID (Ek Parivar Ek Pehchan) is a separate, newer digital ID created at familyid.up.gov.in. One does not replace the other, and offices may ask for either depending on the work.' },
-  { q: 'What is the fee and how long does it take?', a: 'Applying through eSathi costs about ₹10 to ₹15, and a CSC operator charges the ₹30 government fee plus roughly ₹30 to ₹50 as a facilitation charge. A straightforward case is usually ready within 7 to 15 working days, provided the family\'s entry already exists correctly in the register.' },
+  { q: 'What is the fee and how long does it take?', a: 'Applying through eSathi costs about ₹15 as the user charge, and a CSC operator charges a ₹30 user charge per application — that is the total; the centre’s share is included in it. Ask your village secretary about the current process and time.' },
   { q: 'My family\'s names are missing or wrong in the register. What should I do?', a: 'First get the entry itself corrected at the Gram Panchayat — additions of a newborn, a marriage, or removal after a death are done by the Panchayat Secretary on the basis of supporting documents. Once the register entry is right, apply for a fresh Nakal, because the copy only shows what the register contains.' },
   { q: 'Can a family living in a town or city get a Parivar Register Nakal?', a: 'The Parivar Register is a Gram Panchayat record, so it applies to families recorded in a village Panchayat. Families in municipal areas generally rely on other records such as the ration card and municipal registers. If your family originally belongs to a village, the Nakal is issued by that village\'s Panchayat even if you now live elsewhere.' },
   { q: 'For how long is a Parivar Register Nakal valid?', a: 'The Nakal itself does not carry an expiry date, but offices usually ask for a recently issued copy — commonly one taken within the last 6 to 12 months — because family composition changes over time. If a birth, death or marriage has changed the family since your last copy, get a fresh one after updating the register.' },
@@ -19,7 +19,7 @@ const howto = {
     { name: "Choose the Parivar Register Nakal service", text: "In the certificate services list, select the Parivar Register copy (Parivar Register Nakal) option under the Panchayati Raj services." },
     { name: "Enter your Panchayat and family details", text: "Select your district, block and Gram Panchayat carefully, and write the head of the family's name exactly as it appears in the register or on the ration card." },
     { name: "Upload your ID and supporting copy", text: "Attach your Aadhaar and, if available, the ration card or an old Nakal copy. Files must be clear and under 100KB, in JPEG or PDF." },
-    { name: "Pay the fee", text: "Pay the ₹10–15 fee through PAYGOV using UPI, net banking or a debit card, and note the transaction ID." },
+    { name: "Pay the fee", text: "Pay the ₹15 fee through PAYGOV using UPI, net banking or a debit card, and note the transaction ID." },
     { name: "Submit and save the SRN", text: "The Service Request Number sent by SMS is how you will track the application — keep it safe." },
     { name: "Verification by the Panchayat", text: "The application reaches the Gram Panchayat, where the Secretary matches your details with the actual register entry before approving." },
     { name: "Download the certified copy", text: "Once generated, download the signed PDF from your completed applications in eSathi, or collect the stamped copy from the Panchayat if you applied offline." },
@@ -27,7 +27,7 @@ const howto = {
 };
 ---
 
-<Base lang="en" title="Parivar Register Nakal UP (in English): How to Get Certified Copy" description="What the Parivar Register Nakal is, how it differs from the UP Family ID, where to apply on eSathi or at the Gram Panchayat, documents and fees." path="/en/parivar-register-nakal/" altPath="/parivar-register-nakal/" faqs={faqs} updated="27 October 2026" datePublished="2026-10-22" dateModified="2026-10-27" howto={howto}>
+<Base lang="en" title="Parivar Register Nakal UP (in English): How to Get Certified Copy" description="What the Parivar Register Nakal is, how it differs from the UP Family ID, where to apply on eSathi or at the Gram Panchayat, documents and fees." path="/en/parivar-register-nakal/" altPath="/parivar-register-nakal/" faqs={faqs} updated="29 November 2026" datePublished="2026-10-22" dateModified="2026-11-29" howto={howto}>
   <div class="content-col">
     <h1 class="page-title">Parivar Register Nakal — How to Get a Certified Copy of Your Family Register</h1>
 
@@ -50,9 +50,9 @@ const howto = {
         <table class="info">
           <tr><th>What it is</th><td>Certified copy of your family's entry in the Gram Panchayat's Parivar Register</td></tr>
           <tr><th>Issued by</th><td>Gram Panchayat (Panchayat Secretary), applied for online via eSathi or offline at the Panchayat / CSC</td></tr>
-          <tr><th>Fee on eSathi</th><td>₹10–15 (self-application)</td></tr>
-          <tr><th>Fee at CSC</th><td>₹30 government fee + around ₹30–50 facilitation charge</td></tr>
-          <tr><th>Processing time</th><td>Usually 7–15 working days</td></tr>
+          <tr><th>Fee on eSathi</th><td>₹15 (self-application)</td></tr>
+          <tr><th>Fee at CSC</th><td>₹30 (total user charge)</td></tr>
+          <tr><th>Processing time</th><td>Ask your village secretary</td></tr>
           <tr><th>Validity</th><td>No fixed expiry, but offices usually prefer a copy issued within the last 6–12 months</td></tr>
           <tr><th>Helpline</th><td>0522-2304706 · ceghelpdesk@gmail.com</td></tr>
         </table>
@@ -101,7 +101,7 @@ const howto = {
         <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Choose the Parivar Register Nakal service.</strong> In the certificate services list, select the Parivar Register copy (Parivar Register Nakal) option under the Panchayati Raj services.</div></div>
         <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Enter your Panchayat and family details.</strong> Select your district, block and Gram Panchayat carefully, and write the head of the family's name exactly as it appears in the register or on the ration card.</div></div>
         <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Upload your ID and supporting copy.</strong> Attach your Aadhaar and, if available, the ration card or an old Nakal copy. Files must be clear and under 100KB, in JPEG or PDF.</div></div>
-        <div class="step"><div class="step-num">6</div><div class="step-body"><strong>Pay the fee.</strong> Pay the ₹10–15 fee through PAYGOV using UPI, net banking or a debit card, and note the transaction ID.</div></div>
+        <div class="step"><div class="step-num">6</div><div class="step-body"><strong>Pay the fee.</strong> Pay the ₹15 fee through PAYGOV using UPI, net banking or a debit card, and note the transaction ID.</div></div>
         <div class="step"><div class="step-num">7</div><div class="step-body"><strong>Submit and save the SRN.</strong> The Service Request Number sent by SMS is how you will track the application — keep it safe.</div></div>
         <div class="step"><div class="step-num">8</div><div class="step-body"><strong>Verification by the Panchayat.</strong> The application reaches the Gram Panchayat, where the Secretary matches your details with the actual register entry before approving.</div></div>
         <div class="step"><div class="step-num">9</div><div class="step-body"><strong>Download the certified copy.</strong> Once generated, download the signed PDF from your completed applications in eSathi, or collect the stamped copy from the Panchayat if you applied offline.</div></div>
@@ -115,8 +115,8 @@ const howto = {
         <table class="data">
           <thead><tr><th>Channel</th><th>Government Fee</th><th>Extra Charge</th><th>Typical Total</th></tr></thead>
           <tbody>
-            <tr><td>eSathi (apply yourself)</td><td>₹10–15</td><td>None</td><td>₹10–15</td></tr>
-            <tr><td>CSC / Jan Seva Kendra</td><td>₹30</td><td>₹30–50 facilitation</td><td>₹60–80</td></tr>
+            <tr><td>eSathi (apply yourself)</td><td>₹15</td><td>None</td><td>₹15</td></tr>
+            <tr><td>CSC / Jan Seva Kendra</td><td>₹30 (total)</td><td>None — the centre's share is included</td><td>₹30</td></tr>
             <tr><td>Gram Panchayat (offline)</td><td>As per Panchayat fee</td><td>None</td><td>Small fee — take the receipt</td></tr>
           </tbody>
         </table>

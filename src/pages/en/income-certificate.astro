@@ -3,9 +3,9 @@ import Base from '../../layouts/Base.astro';
 
 const faqs = [
   { q: "Who can apply for an income certificate in UP?", a: "Any resident of Uttar Pradesh can apply. The application is usually made in the name of the person whose income needs to be certified — for a student's scholarship, parents often apply in their own name because the family's income is what gets assessed. Aadhaar and a mobile number linked to Aadhaar are required for the eSathi account." },
-  { q: "How much does an income certificate cost in UP?", a: "Applying yourself on eSathi costs ₹10–15 as the government fee. If you apply through a CSC (Jan Seva Kendra), you pay ₹30 plus a facilitation charge of roughly ₹30–50. No other charge is official — do not pay agents more than this." },
+  { q: "How much does an income certificate cost in UP?", a: "Applying yourself on eSathi costs ₹15 as the user charge. If you apply through a CSC (Jan Seva Kendra), you pay a ₹30 user charge per application — that is the total; the centre’s share is included in it. No other charge is official — do not pay agents more than this." },
   { q: "How long is a UP income certificate valid?", a: "An income certificate issued in Uttar Pradesh is generally valid for 3 years from the date of issue. Some schemes or institutions ask for a certificate from the current financial year, so check the requirement of the scheme you are applying to before reusing an old certificate." },
-  { q: "How many days does it take to get an income certificate?", a: "The normal processing time is 7–15 working days. The Lekhpal's field verification is the slowest stage. During the July–September scholarship season, applications surge and files can take longer, so apply well before any deadline." },
+  { q: "How many days does it take to get an income certificate?", a: "The prescribed time limit is 20 days (Janhit Guarantee list). The Lekhpal's field verification is the slowest stage. During the July–September scholarship season, applications surge and files can take longer, so apply well before any deadline." },
   { q: "What income is counted in the certificate?", a: "The certificate records the total annual income of the family from all sources — salary, pension, agriculture, business, rent and any other regular earnings of family members living together. The Lekhpal verifies the declared figures during the field visit, and a mismatch is a common reason for rejection." },
   { q: "My income certificate application was rejected. What should I do?", a: "Log in to eSathi and read the rejection remark carefully — it names the exact problem, such as a blurry scan or missing self-declaration. Fix that issue and submit a fresh application. There is no penalty or extra fee for reapplying." },
   { q: "Can I download the income certificate online?", a: "Yes. Once the status shows Certificate Generated, log in to eSathi, open Completed Applications, click your application and use Print → Save as PDF. The digitally signed PDF is the final certificate; it is also available in DigiLocker after a few days." },
@@ -22,12 +22,12 @@ const howto = {
     { name: "Choose rural or urban correctly", text: "Select whether the address is rural (ग्रामीण) or urban (नगरीय) based on where you actually live. This decides whether the Lekhpal or the Revenue Inspector handles your verification, and choosing the wrong one is a frequent cause of files going back and forth." },
     { name: "Upload the documents", text: "Upload each document in its own field: photograph, Aadhaar, ration card, income proof and the signed self-declaration as JPEG. Check every file is under 100KB and that the text is readable when you zoom in." },
     { name: "Review and submit", text: "Go through the preview once — names should match Aadhaar spellings, the income total should match your declaration, and the mobile number should be one you actually use, because updates come by SMS. Then submit the application." },
-    { name: "Pay the fee through PAYGOV", text: "Pay the ₹10–15 fee online through the PAYGOV gateway using UPI, net banking or a debit card. If money is debited but the payment shows \"pending\", do not pay again — such cases normally reconcile on their own within 24–48 hours." },
+    { name: "Pay the fee through PAYGOV", text: "Pay the ₹15 fee online through the PAYGOV gateway using UPI, net banking or a debit card. If money is debited but the payment shows \"pending\", do not pay again — such cases normally reconcile on their own within 24–48 hours." },
     { name: "Save your SRN", text: "After payment, the portal issues a Service Request Number (SRN), also sent by SMS. Note it down or take a screenshot — you need the SRN to track the application without logging in, and the helpline will ask for it if anything goes wrong." },
   ],
 };
 ---
-<Base lang="en" title="Income Certificate UP (Aay Praman Patra): Apply, Fees" description="Apply for a UP income certificate online on eSathi — documents, ₹10–15 fee, 3-year validity and status check. Step-by-step 2026 guide." path="/en/income-certificate/" altPath="/income-certificate/" faqs={faqs} updated="27 October 2026" datePublished="2026-10-22" dateModified="2026-10-27" howto={howto}>
+<Base lang="en" title="Income Certificate UP (Aay Praman Patra): Apply, Fees" description="Apply for a UP income certificate online on eSathi — documents, ₹15 fee, 3-year validity and status check. Step-by-step 2026 guide." path="/en/income-certificate/" altPath="/income-certificate/" faqs={faqs} updated="29 November 2026" datePublished="2026-10-22" dateModified="2026-11-29" howto={howto}>
 <div class="content-col">
   <h1 class="page-title">Income Certificate in UP — Apply Online on eSathi</h1>
 
@@ -49,9 +49,9 @@ const howto = {
     <h2>Income certificate at a glance</h2>
     <div class="table-scroll">
     <table class="info">
-      <tr><th>Fee via eSathi (self-apply)</th><td>₹10–15</td></tr>
-      <tr><th>Fee via CSC</th><td>₹30 + ₹30–50 facilitation charge</td></tr>
-      <tr><th>Processing time</th><td>7–15 working days</td></tr>
+      <tr><th>Fee via eSathi (self-apply)</th><td>₹15</td></tr>
+      <tr><th>Fee via CSC</th><td>₹30 (total user charge)</td></tr>
+      <tr><th>Processing time</th><td>20 days (prescribed time limit)</td></tr>
       <tr><th>Validity</th><td>3 years from the date of issue</td></tr>
       <tr><th>Where to apply</th><td>esathi.up.gov.in (Citizen Login on edistrict.up.gov.in)</td></tr>
       <tr><th>Issued by</th><td>Tehsildar of your tehsil, after Lekhpal verification</td></tr>
@@ -62,6 +62,7 @@ const howto = {
 
   <section class="box">
     <h2>Documents required for an income certificate</h2>
+    <p><strong>Mandatory proof:</strong> identity proof, address proof, and income proof (such as a salary slip or a statement of farm income). <strong>Situational proof:</strong> documents for other earning family members — only where they affect your family income.</p>
     <p>Keep clear scans or photos of the following ready before you start. Preparing them in advance is the simplest way to avoid a rejection.</p>
     <ul class="checklist">
       <li>Aadhaar card of the applicant</li>
@@ -88,8 +89,8 @@ const howto = {
       <tr><td>Business or shop income</td><td>Yes</td></tr>
       <tr><td>Monthly pension</td><td>Yes</td></tr>
       <tr><td>Rent from property</td><td>Yes</td></tr>
-      <tr><td>House Rent Allowance (HRA) and Travelling Allowance (TA)</td><td>Commonly excluded</td></tr>
-      <tr><td>Commutation of pension (the lump sum taken in place of part of a pension)</td><td>Commonly excluded</td></tr>
+      <tr><td>House Rent Allowance (HRA) and Travelling Allowance (TA)</td><td>Enter as the form asks</td></tr>
+      <tr><td>Commutation of pension (the lump sum taken in place of part of a pension)</td><td>Enter as the form asks</td></tr>
     </table>
     </div>
     <p>Two rules sit behind this table. First, the income of <strong>every earning family member living in the same household</strong> is added together — not only the applicant's. Second, declare only income you can <strong>prove with a document</strong>: the Lekhpal checks the declared figures against the proofs you upload, and a figure with no supporting paper behind it is a common reason for queries.</p>
@@ -99,7 +100,7 @@ const howto = {
       <li><strong>Joint families:</strong> if several brothers live together as one household with a single ration card, their combined income is generally counted together.</li>
       <li><strong>Honesty matters:</strong> during field verification the Lekhpal asks neighbours and checks local records. Declaring far less than the visible reality — a large house, vehicles, a running shop — invites queries and rejection.</li>
     </ul>
-    <p>Add up one full year of income from every source before filling the form, and enter figures you can support with the documents you are uploading.</p>
+    <p>Add up one full year of income from every source before filling the form, and enter figures you can support with the documents you are uploading. If your income comes from both farming and a shop, keep the details of both sources ready before filling the form. Enter the information for the period and in the detail the form asks for.</p>
   </section>
 
   <section class="box">
@@ -153,7 +154,7 @@ const howto = {
       </div></div>
       <div class="step"><div class="step-num"></div><div class="step-body">
         <h3>Pay the fee through PAYGOV</h3>
-        <p>Pay the ₹10–15 fee online through the PAYGOV gateway using UPI, net banking or a debit card. If money is debited but the payment shows "pending", do not pay again — such cases normally reconcile on their own within 24–48 hours.</p>
+        <p>Pay the ₹15 fee online through the PAYGOV gateway using UPI, net banking or a debit card. If money is debited but the payment shows "pending", do not pay again — such cases normally reconcile on their own within 24–48 hours.</p>
       </div></div>
       <div class="step"><div class="step-num"></div><div class="step-body">
         <h3>Save your SRN</h3>
@@ -181,12 +182,12 @@ const howto = {
     <h2>Fees: applying yourself vs through a CSC</h2>
     <div class="table-scroll">
     <table class="data">
-      <tr><th>Route</th><th>Government fee</th><th>Extra charges</th><th>Total you should pay</th></tr>
-      <tr><td>eSathi (self-apply online)</td><td>₹10–15</td><td>None</td><td>₹10–15</td></tr>
-      <tr><td>CSC / Jan Seva Kendra</td><td>₹30</td><td>₹30–50 facilitation</td><td>₹60–80</td></tr>
+      <tr><th>Route</th><th>User charge</th><th>What it covers</th><th>Total you should pay</th></tr>
+      <tr><td>eSathi (self-apply online)</td><td>₹15</td><td>None</td><td>₹15</td></tr>
+      <tr><td>CSC / Jan Seva Kendra</td><td>₹30 (total)</td><td>None — the centre's share is included</td><td>₹30</td></tr>
     </table>
     </div>
-    <p>Applying yourself is cheaper and you keep control of your own login ID and password. Use a CSC only if you have no smartphone or computer access — and even there, never share your eSathi password with the operator; their job is to fill the form on your behalf through their own operator login.</p>
+    <p>Applying yourself is cheaper and you keep control of your own login ID and password. Use a CSC only if you have no smartphone or computer access — and even there, never share your eSathi password with the operator; their job is to fill the form on your behalf through their own operator login.</p><p>Before paying, check the fee details and take a receipt from the Jan Seva Kendra. If a separate charge is asked for printing or scanning, ask for its details too.</p>
   </section>
 
   <section class="box">
@@ -206,7 +207,7 @@ const howto = {
       <li><strong>Wrong rural/urban selection</strong> — the file goes to the wrong verifying officer. Pick the category that matches your actual address.</li>
       <li><strong>Lekhpal could not verify</strong> — if nobody was available at the address during the field visit, the report can go against you. Keep someone informed at home during the expected verification days.</li>
     </ul>
-    <p>A rejection is not a punishment and carries no penalty. Read the remark in your eSathi account, correct the specific problem, and apply again. If your file stays "Under Verification" for more than 15 working days, file a complaint on the portal or call the helpline at <strong>0522-2304706</strong> with your SRN ready.</p>
+    <p>A rejection is not a punishment and carries no penalty. Read the remark in your eSathi account, correct the specific problem, and apply again. If your file stays "Under Verification" for more than 20 days, file a complaint on the portal or call the helpline at <strong>0522-2304706</strong> with your SRN ready.</p>
   </section>
 
   <section class="box">

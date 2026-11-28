@@ -3,12 +3,12 @@ import Base from '../../layouts/Base.astro';
 
 const faqs = [
   { q: 'What is a CSC or Jan Seva Kendra?', a: 'A Common Service Centre (CSC), known locally as a Jan Seva Kendra or Lokvani Kendra, is a small neighbourhood centre run by a local operator (called a VLE) that delivers government services to citizens who cannot or do not want to apply online themselves. Almost every block and town area in UP has several of them.' },
-  { q: 'How much should a CSC charge for a certificate application?', a: 'For certificates like income, caste and domicile, the government fee is ₹30 and the centre may add a facilitation charge of about ₹30 to ₹50, so a fair total is around ₹60 to ₹80. Paying a few hundred rupees for a single certificate application means you are being overcharged.' },
-  { q: 'What should I do if a CSC operator overcharges me?', a: 'Ask for the printed receipt first — the government fee is printed on it. If the operator still demands much more than the standard charges, you can complain on the CM Helpline 1076 or the CSC helpline 14599. Keeping the receipt and the centre\'s name makes the complaint effective.' },
+  { q: 'How much should a CSC charge for a certificate application?', a: 'For certificates like income, caste and domicile, a CSC charges a ₹30 user charge per application — that is the total; the centre’s share is included in it. Applying yourself on eSathi costs ₹15 per application. The Haisiyat certificate has a different fee — check the exact amount on the portal. Paying a few hundred rupees for a single certificate application means you are being overcharged.' },
+  { q: 'What should I do if a CSC operator overcharges me?', a: 'Ask for the printed receipt first — the user charge is printed on it. If the operator still demands much more than the standard charges, you can complain on the CM Helpline 1076 or the CSC helpline 14599. Keeping the receipt and the centre\'s name makes the complaint effective.' },
   { q: 'How do I find the nearest CSC?', a: 'Use the official CSC locator at locator.csccloud.in — enter your state, district and block or village to see the centres near you with their locations. In practice, most people also know their local Jan Seva Kendra by asking around the market or near the tehsil and block offices.' },
   { q: 'Should I give my eSathi login ID and password to the CSC operator?', a: 'No — never. Operators apply using their own VLE credentials on their own system, not your account. Your eSathi login is personal, like a bank password. Anyone who insists on taking your login ID and password, or creates an account in your name and keeps the password, is putting your records at risk.' },
   { q: 'I applied through a CSC. How do I download my certificate later?', a: 'You do not need the operator for this. Create your own free account on eSathi and download issued certificates from there, or get them from DigiLocker, where portal-issued certificates appear under Issued Documents. The certificate belongs to you, not to the centre that filed the application.' },
-  { q: 'Is applying through a CSC faster than applying myself?', a: 'No. The CSC only submits the application; after that, verification by the Lekhpal and approval by the Tehsildar take the same 7 to 15 working days either way. A CSC saves you effort, not time — any operator promising a certificate in one or two days for extra money is misleading you.' },
+  { q: 'Is applying through a CSC faster than applying myself?', a: 'No. The CSC only submits the application; after that, verification by the Lekhpal and approval by the Tehsildar take the same time either way — the prescribed limit for income, caste and domicile certificates is 20 days. A CSC saves you effort, not time — any operator promising a certificate in one or two days for extra money is misleading you.' },
 ];
 
 const howto = {
@@ -17,7 +17,7 @@ const howto = {
     { name: "Find a centre near you", text: "Search on locator.csccloud.in by district and block, or visit the Jan Seva Kendra in your local market." },
     { name: "Carry your documents", text: "Take your Aadhaar, the supporting documents for the certificate you need, and a signed self-declaration form where the service requires one. Clear photocopies are enough for most applications; the operator scans them." },
     { name: "The operator fills and submits the form", text: "The operator logs in with their own VLE credentials, enters your details, uploads the scans and submits the application in the same system your own eSathi application would use." },
-    { name: "Pay and take the receipt", text: "Pay the government fee plus the facilitation charge, and collect the printed receipt. The receipt shows the fee breakup and your application reference (SRN)." },
+    { name: "Pay and take the receipt", text: "Pay the ₹30 user charge — that is the total — and collect the printed receipt. The receipt shows the fee breakup and your application reference (SRN)." },
     { name: "Note your SRN carefully", text: "The Service Request Number on the receipt is your proof and your tracking ID. Photograph the receipt before you leave the centre." },
     { name: "Track the status yourself", text: "You do not need to visit the centre for updates — check the application status online with your SRN any time." },
     { name: "Collect or download the certificate", text: "When the status shows the certificate as generated, either collect the printed copy from the centre or download it yourself through your own eSathi account or DigiLocker, as explained below." },
@@ -25,7 +25,7 @@ const howto = {
 };
 ---
 
-<Base lang="en" title="CSC / Jan Seva Kendra Guide UP: Charges & Safety" description="What a CSC (Jan Seva Kendra) is, how it differs from eSathi, official charges, how to find a centre, and safety rules every applicant should know." path="/en/csc-guide/" altPath="/csc-guide/" faqs={faqs} updated="27 October 2026" datePublished="2026-10-22" dateModified="2026-10-27" howto={howto}>
+<Base lang="en" title="CSC / Jan Seva Kendra Guide UP: Charges & Safety" description="What a CSC (Jan Seva Kendra) is, how it differs from eSathi, official charges, how to find a centre, and safety rules every applicant should know." path="/en/csc-guide/" altPath="/csc-guide/" faqs={faqs} updated="29 November 2026" datePublished="2026-10-22" dateModified="2026-11-29" howto={howto}>
   <div class="content-col">
     <h1 class="page-title">CSC / Jan Seva Kendra Guide — Charges, Process and Safety Rules</h1>
 
@@ -46,8 +46,8 @@ const howto = {
             <tr><td>What it is</td><td>The citizen portal at esathi.up.gov.in</td><td>A physical centre run by an operator (VLE)</td></tr>
             <tr><td>Who fills the form</td><td>You, on your own free account</td><td>The operator, for you</td></tr>
             <tr><td>Login used</td><td>Your own personal login ID and password</td><td>The operator's own VLE credentials at eseva.csccloud.in</td></tr>
-            <tr><td>Cost for a certificate</td><td>₹10–15 portal fee</td><td>₹30 government fee + ₹30–50 facilitation</td></tr>
-            <tr><td>Verification and time taken</td><td colspan="2">Identical for both — Lekhpal verification, Tehsildar approval, usually 7–15 working days</td></tr>
+            <tr><td>Cost for a certificate</td><td>₹15 user charge</td><td>₹30 user charge (total)</td></tr>
+            <tr><td>Verification and time taken</td><td colspan="2">Identical for both — Lekhpal verification, Tehsildar approval; the prescribed limit for income, caste and domicile certificates is 20 days</td></tr>
           </tbody>
         </table>
       </div>
@@ -60,7 +60,7 @@ const howto = {
         <table class="info">
           <tr><th>Also called</th><td>Jan Seva Kendra, Lokvani Kendra, Common Service Centre</td></tr>
           <tr><th>Run by</th><td>A local operator (VLE) authorised under the CSC scheme</td></tr>
-          <tr><th>Standard charges</th><td>₹30 government fee + around ₹30–50 facilitation per certificate application</td></tr>
+          <tr><th>Standard charges</th><td>₹30 user charge (total) per certificate application at a CSC; ₹15 when you apply yourself on eSathi</td></tr>
           <tr><th>Find a centre</th><td>locator.csccloud.in</td></tr>
           <tr><th>CSC helpline</th><td>14599</td></tr>
           <tr><th>Complaint (overcharging)</th><td>CM Helpline 1076 · CSC helpline 14599</td></tr>
@@ -75,7 +75,7 @@ const howto = {
         <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Find a centre near you.</strong> Search on locator.csccloud.in by district and block, or visit the Jan Seva Kendra in your local market.</div></div>
         <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Carry your documents.</strong> Take your Aadhaar, the supporting documents for the certificate you need, and a signed <a href="/en/self-declaration-form/">self-declaration form</a> where the service requires one. Clear photocopies are enough for most applications; the operator scans them.</div></div>
         <div class="step"><div class="step-num">3</div><div class="step-body"><strong>The operator fills and submits the form.</strong> The operator logs in with their own VLE credentials, enters your details, uploads the scans and submits the application in the same system your own eSathi application would use.</div></div>
-        <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Pay and take the receipt.</strong> Pay the government fee plus the facilitation charge, and collect the printed receipt. The receipt shows the fee breakup and your application reference (SRN).</div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Pay and take the receipt.</strong> Pay the ₹30 user charge — that is the total — and collect the printed receipt. The receipt shows the fee breakup and your application reference (SRN).</div></div>
         <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Note your SRN carefully.</strong> The Service Request Number on the receipt is your proof and your tracking ID. Photograph the receipt before you leave the centre.</div></div>
         <div class="step"><div class="step-num">6</div><div class="step-body"><strong>Track the status yourself.</strong> You do not need to visit the centre for updates — check the <a href="/en/#status-check">application status</a> online with your SRN any time.</div></div>
         <div class="step"><div class="step-num">7</div><div class="step-body"><strong>Collect or download the certificate.</strong> When the status shows the certificate as generated, either collect the printed copy from the centre or download it yourself through your own eSathi account or DigiLocker, as explained below.</div></div>
@@ -86,15 +86,16 @@ const howto = {
       <h2>What a CSC Should Charge — and What Is Overcharging</h2>
       <div class="table-scroll">
         <table class="data">
-          <thead><tr><th>Item</th><th>Fair Amount</th><th>Watch Out</th></tr></thead>
+          <thead><tr><th>How to apply</th><th>Applies to</th><th>Fixed charge</th><th>What it covers</th><th>Official source</th></tr></thead>
           <tbody>
-            <tr><td>Government fee (income, caste, domicile, birth, death and similar certificates)</td><td>₹30</td><td>This part is fixed and printed on the receipt</td></tr>
-            <tr><td>Facilitation / service charge</td><td>₹30–50</td><td>Reasonable for the operator's time, scanning and printing</td></tr>
-            <tr><td>Fair total per application</td><td>Around ₹60–80</td><td>Demands of ₹200–500 for one certificate are overcharging</td></tr>
+            <tr><td>Self-service (eSathi)</td><td>Income, caste, domicile, birth, death and similar certificates</td><td>₹15 per application</td><td>The fee is shown on the receipt</td><td>CSC 3.0 arrangement — government order of 3 December 2020 (in force from 16 November 2020)</td></tr>
+            <tr><td>CSC (Jan Seva Kendra)</td><td>Income, caste, domicile, birth, death and similar certificates</td><td>₹30 per application</td><td>Total charge — includes the centre’s share</td><td>CSC 3.0 arrangement — government order of 3 December 2020 (in force from 16 November 2020)</td></tr>
+            <tr><td>Solvency certificate</td><td>Solvency (Haisiyat) certificate</td><td>Check portal</td><td>Different fee from ordinary certificates</td><td>Check the exact amount on the portal when you apply</td></tr>
             <tr><td>Printing an issued certificate</td><td>Small printing charge</td><td>Downloading it yourself on eSathi or DigiLocker is free</td></tr>
           </tbody>
         </table>
       </div>
+      <p>Before paying, check the fee details and take a receipt from the Jan Seva Kendra. If a separate charge is asked for printing or scanning, ask for its details too.</p>
       <p class="warn">If an operator charges far above these amounts, refuses a receipt, or asks for extra money "to get it done fast", do not pay quietly. Note the centre's name and location and complain on the CM Helpline <strong>1076</strong> or the CSC helpline <strong>14599</strong>. Overcharging survives only because most people never report it.</p>
     </section>
 
@@ -104,7 +105,7 @@ const howto = {
         <table class="data">
           <thead><tr><th>Choosing a CSC</th><th>Applying Yourself on eSathi</th></tr></thead>
           <tbody>
-            <tr><td><strong>Pros:</strong> no computer or scanner needed; the operator knows the form and the local office's habits; useful for elderly applicants and anyone uncomfortable with online forms; printing done on the spot.</td><td><strong>Pros:</strong> cheapest route (₹10–15); your documents and login stay in your own hands; you can apply any time, including at night; status and download are fully under your control.</td></tr>
+            <tr><td><strong>Pros:</strong> no computer or scanner needed; the operator knows the form and the local office's habits; useful for elderly applicants and anyone uncomfortable with online forms; printing done on the spot.</td><td><strong>Pros:</strong> cheapest route (₹15); your documents and login stay in your own hands; you can apply any time, including at night; status and download are fully under your control.</td></tr>
             <tr><td><strong>Cons:</strong> costs more; you depend on the centre's timings and honesty; your personal documents pass through someone else's computer; a careless operator's typing mistake becomes your correction problem.</td><td><strong>Cons:</strong> you need a phone/computer, internet and a way to scan documents under 100KB; first-time registration takes 10–15 minutes of care.</td></tr>
           </tbody>
         </table>

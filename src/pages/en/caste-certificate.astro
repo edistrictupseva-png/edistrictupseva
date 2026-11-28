@@ -3,10 +3,10 @@ import Base from '../../layouts/Base.astro';
 
 const faqs = [
   { q: "Who can get a caste certificate in Uttar Pradesh?", a: "Any UP resident who belongs to a caste notified as Scheduled Caste (SC), Scheduled Tribe (ST) or Other Backward Class (OBC) in the Uttar Pradesh state list can apply. The caste must appear in the UP list specifically — a caste recognised in another state may not be listed in UP, and the certificate is issued on the basis of the state list." },
-  { q: "How much does a caste certificate cost in UP?", a: "Applying yourself on eSathi costs ₹10–15. Through a CSC you pay ₹30 plus a facilitation charge of about ₹30–50. Nothing beyond this is official, so refuse any higher demand from agents." },
+  { q: "How much does a caste certificate cost in UP?", a: "Applying yourself on eSathi costs ₹15 as the user charge. Through a CSC you pay a ₹30 user charge per application — that is the total; the centre's share is included in it. Nothing beyond this is official, so refuse any higher demand from agents." },
   { q: "How long is a UP caste certificate valid?", a: "SC and ST certificates are valid for a lifetime — caste does not change. OBC Non-Creamy Layer certificates are different: creamy layer status depends on current family income, so an OBC NCL certificate is typically valid for 1–3 years and institutions often ask for one issued in the current financial year." },
   { q: "What documents prove my caste?", a: "The strongest proof is an existing caste certificate of your father or another close paternal relative. If the family has none, a certificate from the Gram Pradhan or local councillor confirming your caste, along with school records or older revenue documents mentioning caste, is used and then verified by the Lekhpal in the field." },
-  { q: "How many days does a caste certificate take?", a: "Normally 7–15 working days. The Lekhpal verifies your caste locally — speaking to neighbours and checking records — before the Tehsildar signs. Expect delays during the July–September scholarship season." },
+  { q: "How many days does a caste certificate take?", a: "The prescribed time limit is 20 days (Janhit Guarantee list). The Lekhpal verifies your caste locally — speaking to neighbours and checking records — before the Tehsildar signs. Expect delays during the July–September scholarship season." },
   { q: "What is the difference between OBC and OBC Non-Creamy Layer?", a: "OBC is the caste category; Non-Creamy Layer (NCL) is an income-based sub-status within it. Reservation benefits in jobs and admissions are available only to the non-creamy layer, broadly families below the prescribed income ceiling (₹8 lakh per year for central purposes). The certificate records both your caste and, for OBC applicants, your NCL status." },
   { q: "My caste certificate application was rejected. What now?", a: "Open eSathi and read the rejection remark. Common causes are weak caste proof, a missing or unsigned self-declaration, or a name mismatch with Aadhaar. Correct the specific issue and apply again — there is no penalty for reapplying." },
   { q: "Can I apply for a caste certificate from another district?", a: "Apply in the district and tehsil where you permanently reside and where your family's caste records and local verification are possible. The Lekhpal of your own area verifies caste, so applying from an unrelated tehsil usually leads to the file being returned." },
@@ -22,12 +22,12 @@ const howto = {
     { name: "Enter the caste proof details", text: "If your father or a relative already holds a caste certificate, enter its certificate number and issuing details in the form. This links your application to an existing verified record and noticeably speeds up verification." },
     { name: "Select rural or urban", text: "Choose ग्रामीण (rural) or नगरीय (urban) according to your actual residence. This routes the file to the correct verifying officer — the Lekhpal for villages, the Revenue Inspector for urban areas." },
     { name: "Upload the documents", text: "Upload the photograph, Aadhaar, ration card, caste proof and the signed self-declaration (JPEG only). Every file under 100KB and clearly readable — the Lekhpal and Tehsildar decide from these scans before the field visit." },
-    { name: "Review, submit and pay", text: "Check the preview against your Aadhaar and caste proof, submit, and pay the ₹10–15 fee through PAYGOV (UPI, net banking or debit card). If a payment debits but shows pending, wait 24–48 hours for reconciliation instead of paying twice." },
+    { name: "Review, submit and pay", text: "Check the preview against your Aadhaar and caste proof, submit, and pay the ₹15 fee through PAYGOV (UPI, net banking or debit card). If a payment debits but shows pending, wait 24–48 hours for reconciliation instead of paying twice." },
     { name: "Note your SRN", text: "The portal generates a Service Request Number (SRN), also sent by SMS. Keep it safe — it is your tracking reference and the first thing the helpline will ask for." },
   ],
 };
 ---
-<Base lang="en" title="Caste Certificate UP (Jati Praman Patra): SC/ST & OBC" description="Apply for a UP caste certificate (SC/ST/OBC) online — documents, ₹10–15 fee, validity rules and NCL explained. Step-by-step eSathi guide." path="/en/caste-certificate/" altPath="/caste-certificate/" faqs={faqs} updated="27 October 2026" datePublished="2026-10-22" dateModified="2026-10-27" howto={howto}>
+<Base lang="en" title="Caste Certificate UP (Jati Praman Patra): SC/ST & OBC" description="Apply for a UP caste certificate (SC/ST/OBC) online — documents, ₹15 fee, validity rules and NCL explained. Step-by-step eSathi guide." path="/en/caste-certificate/" altPath="/caste-certificate/" faqs={faqs} updated="29 November 2026" datePublished="2026-10-22" dateModified="2026-11-29" howto={howto}>
 <div class="content-col">
   <h1 class="page-title">Caste Certificate in UP — Apply Online on eSathi</h1>
 
@@ -49,9 +49,9 @@ const howto = {
     <h2>Caste certificate at a glance</h2>
     <div class="table-scroll">
     <table class="info">
-      <tr><th>Fee via eSathi (self-apply)</th><td>₹10–15</td></tr>
-      <tr><th>Fee via CSC</th><td>₹30 + ₹30–50 facilitation charge</td></tr>
-      <tr><th>Processing time</th><td>7–15 working days</td></tr>
+      <tr><th>Fee via eSathi (self-apply)</th><td>₹15</td></tr>
+      <tr><th>Fee via CSC</th><td>₹30 (total user charge)</td></tr>
+      <tr><th>Processing time</th><td>20 days (prescribed time limit)</td></tr>
       <tr><th>Validity — SC / ST</th><td>Lifetime</td></tr>
       <tr><th>Validity — OBC Non-Creamy Layer</th><td>1–3 years (income-linked, see below)</td></tr>
       <tr><th>Where to apply</th><td>esathi.up.gov.in (Citizen Login on edistrict.up.gov.in)</td></tr>
@@ -150,14 +150,14 @@ const howto = {
       </div></div>
       <div class="step"><div class="step-num"></div><div class="step-body">
         <h3>Review, submit and pay</h3>
-        <p>Check the preview against your Aadhaar and caste proof, submit, and pay the ₹10–15 fee through PAYGOV (UPI, net banking or debit card). If a payment debits but shows pending, wait 24–48 hours for reconciliation instead of paying twice.</p>
+        <p>Check the preview against your Aadhaar and caste proof, submit, and pay the ₹15 fee through PAYGOV (UPI, net banking or debit card). If a payment debits but shows pending, wait 24–48 hours for reconciliation instead of paying twice.</p>
       </div></div>
       <div class="step"><div class="step-num"></div><div class="step-body">
         <h3>Note your SRN</h3>
         <p>The portal generates a Service Request Number (SRN), also sent by SMS. Keep it safe — it is your tracking reference and the first thing the helpline will ask for.</p>
       </div></div>
     </div>
-    <div class="note">What happens next: the Lekhpal verifies your caste in the field — he speaks to neighbours, checks the Pradhan's records and any old documents — and reports to the Tehsildar, who issues the certificate with a digital signature. For first-time family applications this enquiry is more detailed, so allow the full 15 working days.</div>
+    <div class="note">What happens next: the Lekhpal verifies your caste in the field — he speaks to neighbours, checks the Pradhan's records and any old documents — and reports to the Tehsildar, who issues the certificate with a digital signature. For first-time family applications this enquiry is more detailed, so allow the full 20-day limit.</div>
   </section>
 
   <section class="box">
@@ -170,7 +170,7 @@ const howto = {
       <li><strong>Old land records</strong> — revenue and land records that mention the family's caste, which carry weight because they predate the application.</li>
       <li><strong>The Pradhan's statement</strong> — the Gram Pradhan's confirmation of the family's caste in rural areas.</li>
     </ul>
-    <p>First-time family applications get the most detailed enquiry, which is why they take the full 15 working days. Keep the family's oldest proofs ready — a father's certificate, the Parivar Register entry or old land records — because they answer the Lekhpal's questions before he has to ask them.</p>
+    <p>First-time family applications get the most detailed enquiry, which is why they take the full 20-day limit. Keep the family's oldest proofs ready — a father's certificate, the Parivar Register entry or old land records — because they answer the Lekhpal's questions before he has to ask them.</p>
   </section>
 
   <section class="box">
@@ -178,8 +178,8 @@ const howto = {
     <div class="table-scroll">
     <table class="data">
       <tr><th>Route</th><th>Government fee</th><th>Extra charges</th><th>Total you should pay</th></tr>
-      <tr><td>eSathi (self-apply online)</td><td>₹10–15</td><td>None</td><td>₹10–15</td></tr>
-      <tr><td>CSC / Jan Seva Kendra</td><td>₹30</td><td>₹30–50 facilitation</td><td>₹60–80</td></tr>
+      <tr><td>eSathi (self-apply online)</td><td>₹15</td><td>None</td><td>₹15</td></tr>
+      <tr><td>CSC / Jan Seva Kendra</td><td>₹30 (total)</td><td>None — the centre's share is included</td><td>₹30</td></tr>
     </table>
     </div>
     <p>If you use a CSC, the operator applies through their own operator login — never hand over your personal eSathi password. Read more in the <a href="/en/csc-guide/">CSC guide</a>.</p>
@@ -201,7 +201,7 @@ const howto = {
       <li><strong>OBC income too high for NCL</strong> — if the family's income crosses the ceiling, the NCL certificate is refused; the remark states the income reason.</li>
       <li><strong>Wrong tehsil or rural/urban choice</strong> — the verifying officer is not the one for your area; correct the selection and resubmit.</li>
     </ul>
-    <p>Rejection carries no penalty and no extra fee. Read the remark in your eSathi account, fix that specific point and apply again. For a file pending beyond 15 working days, complain on the portal or call <strong>0522-2304706</strong> with your SRN.</p>
+    <p>Rejection carries no penalty and no extra fee. Read the remark in your eSathi account, fix that specific point and apply again. For a file pending beyond 20 days, complain on the portal or call <strong>0522-2304706</strong> with your SRN.</p>
   </section>
 
   <section class="box">
