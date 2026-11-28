@@ -5,8 +5,8 @@ import { blogPostsEn } from '../../data/blog-posts';
 const faqs = [
   { q: "What is the eDistrict UP citizen login URL?", a: "The citizen login is at esathi.up.gov.in. You can also start from edistrict.up.gov.in and click the Citizen Login (eSathi) option. The old address edistrict.up.nic.in no longer works directly — it redirects to edistrict.up.gov.in." },
   { q: "Are the Login ID and mobile number the same thing?", a: "No. Your Login ID is the permanent 6–8 character username you chose during registration (for example, atul123). It is not your mobile number. If you forget it, use the Forgot Login ID option on the login page and it will be sent to your registered mobile by SMS." },
-  { q: "How much does a certificate cost on eDistrict UP?", a: "Charges can vary by service and application channel. Treat the current amount displayed by the official portal as final. At a CSC, ask for the government/user charge and facilitation charge separately and insist on an itemised receipt." },
-  { q: "How long does a certificate take to be issued?", a: "Most certificates take 7–15 working days. The Haisiyat certificate takes longer, around 15–21 days. Field verification by the Lekhpal is the slowest stage, and applications move slower during the July–September scholarship season." },
+  { q: "How much does a certificate cost on eDistrict UP?", a: "Charges can vary by service and application channel. Treat the current amount displayed by the official portal as final. At a CSC, the ₹30 user charge is the total — ask for an itemised receipt, and if a separate charge is asked for printing or scanning, ask for its details." },
+  { q: "How long does a certificate take to be issued?", a: "Income, caste and domicile certificates have a prescribed time limit of 20 days; a solvency (Haisiyat) certificate has 30 days (Janhit Guarantee list). Field verification by the Lekhpal is the slowest stage, and applications move slower during the July–September scholarship season." },
   { q: "Is a digitally signed certificate valid?", a: "A document issued and digitally signed by the competent authority can be verified as an electronic record. Acceptance, required issue date and format for a particular court, university, bank or recruitment follow that institution's current rules." },
   { q: "Are eDistrict UP and eSathi the same thing?", a: "They are two parts of one system. eDistrict is the back-end platform that connects district offices and departments, while eSathi is the citizen-facing portal where you register, log in, apply and download. When people say eDistrict UP login, they mean the eSathi citizen login." },
   { q: "Do I need Aadhaar to register on eSathi?", a: "Follow the identity and OTP method currently shown on the official registration screen. Keep an active mobile ready; if Aadhaar e-KYC is requested, complete it only through the official flow." },
@@ -19,22 +19,23 @@ const faqs = [
   { q: "How can a university or employer verify my certificate?", a: "Anyone can verify a certificate without logging in. On edistrict.up.gov.in, open Certificate Verification, enter the Certificate Number printed on the document (not the SRN), and match the details shown with the certificate. Scanning the QR code on the certificate opens the same verification page in seconds." },
   { q: "Why does my downloaded PDF show 'signature invalid'?", a: "This is a reader problem, not a certificate problem. Most PDF readers do not include Indian Certifying Authority root certificates in their trust stores, so they warn about the digital signature. Open the file in Adobe Acrobat Reader, click the signature and choose Validate Signature — a genuine certificate will show as valid." },
   { q: "What documents do I need for income, caste and domicile certificates?", a: "Identity, address, photograph, declaration and service-specific evidence are commonly requested. Read the current checklist and follow the size/format displayed for each upload field rather than assuming one universal 100 KB rule." },
-  { q: "My application has been stuck for more than 15 days. What can I do?", a: "Start with a complaint on the portal itself, then call the helpline 0522-2304706 with your SRN ready. If it still does not move, raise it on CM Helpline 1076 or IGRS. Under the UP Janhit Guarantee Act, 2011, you can file a first appeal to the ADM within 30 days of the prescribed time limit expiring, and a second appeal to the DM within 60 days." },
-  { q: "Can I get my certificate made at a CSC instead of applying myself?", a: "Yes. At a CSC or Lokvani centre, the operator applies on your behalf using their own VLE credentials (eseva.csccloud.in). You pay the government fee plus a facilitation charge, which is higher than the ₹10–15 self-service cost. Never share your personal eSathi Login ID or password with any operator — they do not need it." },
+  { q: "My application has been stuck for more than 20 days. What can I do?", a: "Start with a complaint on the portal itself, then call the helpline 0522-2304706 with your SRN ready. If it still does not move, raise it on CM Helpline 1076 or IGRS. Under the UP Janhit Guarantee Act, 2011, you can file a first appeal to the ADM within 30 days of the prescribed time limit expiring, and a second appeal to the DM within 60 days." },
+  { q: "Can I get my certificate made at a CSC instead of applying myself?", a: "Yes. At a CSC or Lokvani centre, the operator applies on your behalf using their own VLE credentials (eseva.csccloud.in). You pay a ₹30 user charge per application, which is higher than the ₹15 self-service cost. Never share your personal eSathi Login ID or password with any operator — they do not need it." },
   { q: "How long is each certificate valid?", a: "Birth and death registrations are permanent civil records, but an institution can require a recently issued extract. For income, OBC-NCL, EWS, domicile and other certificates, follow the current issuing-authority rule and the notice of the institution receiving it." },
   { q: "Can I apply for a UP certificate from outside Uttar Pradesh?", a: "You can open the portal and apply from anywhere, but eligibility depends on the certificate. Domicile and caste certificates, for example, are issued on the basis of your Uttar Pradesh residence and records, and verification happens at your UP address — so the applicant must genuinely belong to Uttar Pradesh for those services." },
 ];
 ---
 
-<Base lang="en" title="eDistrict UP 2026: eSathi Login, Apply, Status & Download — Complete Guide" description="Use eDistrict UP in 2026: register or log in to eSathi, apply for UP certificates online, check application status, and download or verify your certificate." path="/en/" altPath="/" faqs={faqs} updated="27 October 2026" datePublished="2026-10-22" dateModified="2026-10-27">
+<Base lang="en" title="eDistrict UP 2026: eSathi Login, Apply, Status & Download — Complete Guide" description="Use eDistrict UP in 2026: register or log in to eSathi, apply for UP certificates online, check application status, and download or verify your certificate." path="/en/" altPath="/" faqs={faqs} updated="29 November 2026" datePublished="2026-10-22" dateModified="2026-11-29">
 
 <section class="hero">
   <div class="wrap">
     <div class="pills">
-      <span class="pill">325+ Services</span>
+      <span class="pill">359 Services</span>
       <span class="pill">75 Districts</span>
-      <span class="pill">47 Departments</span>
+      <span class="pill">56 Departments</span>
     </div>
+    <p style="font-size:0.85rem; opacity:0.8; margin-top:0.5rem">Source: Principal Secretary, Department of IT &amp; Electronics, September 2026 (services/departments); districts — NeGD project profile</p>
     <h1>eDistrict UP 2026: Login, Certificate Status, Download &amp; Online Application</h1>
     <p class="sub">One complete guide to Uttar Pradesh's certificate portal — how to register on eSathi, apply for income, caste, domicile, birth and death certificates, track your application with an SRN, download the signed PDF, and fix the problems that stop most people.</p>
     <div class="cta-row">
@@ -118,8 +119,8 @@ const faqs = [
 
   <div class="box" id="what-is-edistrict">
     <h2>What is eDistrict UP?</h2>
-    <p>eDistrict UP is the Uttar Pradesh government's online service-delivery platform for citizen certificates and related services. Through this single system, a resident of the state can apply for a certificate, follow its progress and download the final digitally signed document — without repeated trips to the tehsil or block office. The platform covers all 75 districts of Uttar Pradesh and brings together more than 325 services from 47 government departments.</p>
-    <p>The system was launched in December 2008 under the National e-Governance Plan and is developed and run by the NIC UP State Unit, based at Yojana Bhawan in Lucknow. Since its launch, more than 36.90 crore certificates have been issued through it, which gives a sense of how central it has become to everyday paperwork in the state — scholarships, admissions, government jobs, bank work and court matters all routinely ask for certificates that originate here. In 2019, the platform received a Gems of Digital India Award (Analyst's Choice).</p>
+    <p>eDistrict UP is the Uttar Pradesh government's online service-delivery platform for citizen certificates and related services. Through this single system, a resident of the state can apply for a certificate, follow its progress and download the final digitally signed document — without repeated trips to the tehsil or block office. As of September 2026, the platform brings together 359 services from 56 departments, according to the Principal Secretary of Uttar Pradesh's Department of IT &amp; Electronics, and covers all 75 districts of the state.</p>
+    <p>The system was launched in December 2008 under the National e-Governance Plan and is developed and run by the NIC UP State Unit, based at Yojana Bhawan in Lucknow. According to the NeGD project profile, 36.90 crore certificates have been issued through it so far, which gives a sense of how central it has become to everyday paperwork in the state — scholarships, admissions, government jobs, bank work and court matters all routinely ask for certificates that originate here. In 2019, the platform received a Gems of Digital India Award (Analyst's Choice).</p>
     <p>One point that confuses many first-time users: citizens never deal with the "eDistrict" back office directly. Everything a citizen touches — registration, login, application, payment, status and download — happens on the citizen portal called <strong>eSathi</strong>, explained in the next section.</p>
     <div class="table-scroll">
       <table class="info">
@@ -129,7 +130,7 @@ const faqs = [
         <tr><th>Email</th><td>ceghelpdesk@gmail.com</td></tr>
         <tr><th>Payment</th><td>PAYGOV — UPI, net banking, debit card</td></tr>
         <tr><th>DigiLocker</th><td>Connected — issued certificates are available at digilocker.gov.in</td></tr>
-        <tr><th>Coverage</th><td>325+ services, 47 departments, all 75 districts of UP</td></tr>
+        <tr><th>Coverage</th><td>359 services, 56 departments, all 75 districts of UP</td></tr>
       </table>
     </div>
     <div class="note"><strong>Used the old address?</strong> If you earlier used edistrict.up.nic.in, note that it now redirects automatically to edistrict.up.gov.in. Update your bookmarks to the .gov.in address and be careful with look-alike websites — the official portal ends with <strong>up.gov.in</strong> only.</div>
@@ -146,7 +147,7 @@ const faqs = [
         <tr><th></th><th>eDistrict</th><th>eSathi</th><th>CSC</th></tr>
         <tr><td><strong>What it is</strong></td><td>Back-end system linking district offices</td><td>Citizen portal</td><td>Physical service centre</td></tr>
         <tr><td><strong>Who uses it</strong></td><td>Government officers</td><td>You, the citizen</td><td>Operators, on your behalf</td></tr>
-        <tr><td><strong>Fee per certificate</strong></td><td>—</td><td>₹10–15</td><td>₹30 + extra facilitation charges</td></tr>
+        <tr><td><strong>Fee per certificate</strong></td><td>—</td><td>₹15 user charge</td><td>₹30 user charge (total)</td></tr>
         <tr><td><strong>Where</strong></td><td>edistrict.up.gov.in (information &amp; status)</td><td>esathi.up.gov.in</td><td>Your nearest Jan Seva Kendra / Lokvani centre</td></tr>
       </table>
     </div>
@@ -178,34 +179,35 @@ const faqs = [
     <p>Not a certificate, but a mandatory upload for income, caste and domicile applications. It must be filled, signed and uploaded as a <strong>JPEG</strong> image — the portal does not accept it as a PDF. Our guide explains how to fill it correctly, because an unsigned or wrongly formatted declaration is a leading cause of rejection.</p>
 
     <h3 id="haisiyat-certificate">Haisiyat Certificate (हैसियत प्रमाण पत्र) — Solvency Certificate</h3>
-    <p>The Haisiyat certificate states your financial standing — essentially, official proof of what you are worth. It is most commonly demanded from contractors and firms bidding for government tenders and contracts, and anywhere else a department or institution needs verified proof of solvency before trusting you with work or money. Because it certifies a financial position rather than a simple fact, it is priced and processed differently from ordinary certificates: the fee is <strong>₹120</strong> on eSathi (₹120 plus extra charges at a CSC), processing takes <strong>15–21 days</strong>, and the certificate remains valid for <strong>3 years</strong>. Apply well before any tender deadline — this is not a document that can be arranged at the last moment.</p>
+    <p>The Haisiyat certificate states your financial standing — essentially, official proof of what you are worth. It is most commonly demanded from contractors and firms bidding for government tenders and contracts, and anywhere else a department or institution needs verified proof of solvency before trusting you with work or money. Because it certifies a financial position rather than a simple fact, it is priced and processed differently from ordinary certificates: the fee is higher than for ordinary certificates — check the exact amount on the portal when you apply — processing takes <strong>30 days</strong> (Janhit Guarantee list), and the certificate remains valid for <strong>3 years</strong>. Apply well before any tender deadline — this is not a document that can be arranged at the last moment.</p>
 
     <h3 id="character-certificate">Character Certificate (चरित्र प्रमाण पत्र)</h3>
-    <p>A character certificate confirms that you have a clean conduct record, and it is typically demanded during job joining — especially in government and uniformed services — and in some visa and institutional processes. The application goes through the same eSathi route as other certificates and carries the standard <strong>₹10–15</strong> fee, with the usual 7–15 working day processing time. Unlike income or domicile certificates, it has no fixed statutory validity — the organisation asking for it usually wants a recently issued one, so apply close to the date you actually need to submit it rather than months in advance.</p>
+    <p>A character certificate confirms that you have a clean conduct record, and it is typically demanded during job joining — especially in government and uniformed services — and in some visa and institutional processes. The application goes through the same eSathi route as other certificates and carries the standard <strong>₹15</strong> fee. Its processing time is not fixed in the Janhit Guarantee list — see the <a href="/en/status-verification/#time-limit">time-limit section on the status guide</a>. Unlike income or domicile certificates, it has no fixed statutory validity — the organisation asking for it usually wants a recently issued one, so apply close to the date you actually need to submit it rather than months in advance.</p>
 
     <h3 id="ews-certificate">EWS Certificate (आर्थिक रूप से कमजोर वर्ग प्रमाण पत्र)</h3>
-    <p>The EWS certificate is for applicants from the general category whose family income falls within the Economically Weaker Section limit. It is used to claim the EWS reservation in government jobs and educational admissions. It carries the standard <strong>₹10–15</strong> eSathi fee and 7–15 working day processing, but note its validity carefully: an EWS certificate is valid for <strong>one financial year only</strong>. If your admission or recruitment process crosses into a new financial year, you will need a fresh certificate — plan the timing before you apply. Read the full <a href="/en/ews-certificate/">EWS certificate guide</a> for the income and property tests, the family definition and the documents.</p>
+    <p>The EWS certificate is for applicants from the general category whose family income falls within the Economically Weaker Section limit. It is used to claim the EWS reservation in government jobs and educational admissions. It carries the standard <strong>₹15</strong> eSathi fee, but note its validity carefully: an EWS certificate is valid for <strong>one financial year only</strong>. If your admission or recruitment process crosses into a new financial year, you will need a fresh certificate — plan the timing before you apply. Its processing time is not fixed in the Janhit Guarantee list — see the <a href="/en/status-verification/#time-limit">time-limit section on the status guide</a>. Read the full <a href="/en/ews-certificate/">EWS certificate guide</a> for the income and property tests, the family definition and the documents.</p>
   </div>
 
 
 
   <div class="box" id="fees">
     <h2>Certificate fees — eSathi vs CSC (2026)</h2>
-    <p>Applying yourself on eSathi is always the cheapest route. At a CSC you pay the government fee plus the centre's facilitation charges. The table below shows the standard position for the main certificates — fees can change, so always confirm the amount shown on edistrict.up.gov.in at the time you apply.</p>
+    <p>Applying yourself on eSathi is always the cheapest route. At a CSC you pay a ₹30 user charge per application — that is the total; the centre's share is included in it. The table below shows the standard position for the main certificates — fees can change, so always confirm the amount shown on edistrict.up.gov.in at the time you apply.</p>
     <div class="table-scroll">
       <table class="data">
         <tr><th>Certificate</th><th>eSathi</th><th>CSC</th><th>Processing</th><th>Validity</th></tr>
-        <tr><td>Income</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>3 years</td></tr>
-        <tr><td>Caste (SC/ST)</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>Lifetime</td></tr>
-        <tr><td>Caste (OBC NCL)</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>1–3 years</td></tr>
-        <tr><td>Domicile</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>Lifetime</td></tr>
-        <tr><td>Birth</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>Permanent</td></tr>
-        <tr><td>Death</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>Permanent</td></tr>
-        <tr><td>Haisiyat (Solvency)</td><td>₹120</td><td>₹120 + extra</td><td>15–21 days</td><td>3 years</td></tr>
-        <tr><td>EWS</td><td>₹10–15</td><td>₹30 + extra</td><td>7–15 days</td><td>1 financial year</td></tr>
+        <tr><td>Income</td><td>₹15</td><td>₹30 (total user charge)</td><td>20 days</td><td>3 years</td></tr>
+        <tr><td>Caste (SC/ST)</td><td>₹15</td><td>₹30 (total user charge)</td><td>20 days</td><td>Lifetime</td></tr>
+        <tr><td>Caste (OBC NCL)</td><td>₹15</td><td>₹30 (total user charge)</td><td>20 days</td><td>1–3 years</td></tr>
+        <tr><td>Domicile</td><td>₹15</td><td>₹30 (total user charge)</td><td>20 days</td><td>Lifetime</td></tr>
+        <tr><td>Birth</td><td>₹15</td><td>₹30 (total user charge)</td><td>See status guide</td><td>Permanent</td></tr>
+        <tr><td>Death</td><td>₹15</td><td>₹30 (total user charge)</td><td>See status guide</td><td>Permanent</td></tr>
+        <tr><td>Haisiyat (Solvency)</td><td>Check portal</td><td>Check portal</td><td>30 days</td><td>3 years</td></tr>
+        <tr><td>EWS</td><td>₹15</td><td>₹30 (total user charge)</td><td>See status guide</td><td>1 financial year</td></tr>
       </table>
     </div>
-    <p>Processing time depends mainly on how fast field verification moves in your area — a Lekhpal or Revenue Inspector has to verify your details on the ground. Where officers are active, revenue certificates are sometimes completed in 3–5 days; where files pile up, the full 15 days is normal. Do not pay anyone a "speed money" bribe to jump this queue — if someone demands extra money, use the complaint and helpline routes described in the <a href="#legal-rights">legal rights section</a> below.</p>
+      <p>The time limits for birth, death and EWS certificates are not in the Janhit Guarantee list — see the <a href="/en/status-verification/#time-limit">time-limit section on the status guide</a>. The Haisiyat certificate has a different fee from ordinary certificates — check the exact amount on the portal.</p>
+    <p>Processing time depends mainly on how fast field verification moves in your area — a Lekhpal or Revenue Inspector has to verify your details on the ground. Where officers are active, revenue certificates are sometimes completed in 3–5 days; where files pile up, the full 20-day limit is normal. Do not pay anyone a "speed money" bribe to jump this queue — if someone demands extra money, use the complaint and helpline routes described in the <a href="#legal-rights">legal rights section</a> below.</p>
   </div>
 
   <div class="box" id="registration-login">
@@ -469,7 +471,7 @@ const faqs = [
     <div class="table-scroll">
       <table class="data">
         <tr><th>Factor</th><th>eSathi (online, yourself)</th><th>CSC / Jan Seva Kendra</th><th>Tehsil / block office</th></tr>
-        <tr><td>Cost</td><td>₹10–15 government fee</td><td>₹30 fee + ₹30–50 facilitation charges</td><td>No fixed official fee, but agent/tout charges of ₹200–500 are common</td></tr>
+        <tr><td>Cost</td><td>₹15 user charge</td><td>₹30 user charge (total)</td><td>No fixed official fee, but agent/tout charges of ₹200–500 are common</td></tr>
         <tr><td>Effort</td><td>Apply from home in minutes</td><td>One visit to the centre</td><td>Repeated office visits</td></tr>
         <tr><td>Tracking</td><td>Live status with your SRN, anytime</td><td>Depends on the operator informing you</td><td>Manual follow-up at the office</td></tr>
         <tr><td>Payment</td><td>PAYGOV — UPI, net banking, debit card</td><td>Cash or digital at the centre</td><td>Cash and stamp paper</td></tr>
@@ -487,7 +489,7 @@ const faqs = [
     <h3>2. Document upload keeps failing</h3>
     <p>Every file must be below <strong>100 KB</strong>, in JPEG or PDF format. A black-and-white scan at 200 DPI usually lands within the limit; free online compressors can shrink larger files. One special rule catches many people: the <a href="/en/self-declaration-form/">self-declaration form</a> must be uploaded as a <strong>JPEG</strong> — the portal rejects it as a PDF.</p>
     <h3>3. Application stuck at "Under Verification" for weeks</h3>
-    <p>The normal window is 7–15 working days, most of it field verification. If 15 working days have genuinely passed, stop waiting silently — file a complaint on the portal and use the escalation ladder in the <a href="#legal-rights">legal rights section</a>.</p>
+    <p>The prescribed time limit for income, caste and domicile certificates is 20 days (Janhit Guarantee list), most of it field verification. If 20 days have genuinely passed, stop waiting silently — file a complaint on the portal and use the escalation ladder in the <a href="#legal-rights">legal rights section</a>.</p>
     <h3>4. Money deducted but status shows "Payment Pending"</h3>
     <p>Do not pay again. Payment reconciliation is automatic and usually completes within 24–48 hours. If it is still pending after that, contact the helpline with your transaction ID and a screenshot of the deduction.</p>
     <h3>5. Portal not opening or showing server errors</h3>
@@ -502,7 +504,7 @@ const faqs = [
 
   <div class="box" id="legal-rights">
     <h2>Certificate delayed? Your legal rights under the Janhit Guarantee Act</h2>
-    <p>Most applicants do not know this: timely delivery of these certificates is not a favour, it is a legal guarantee. The <strong>UP Janhit Guarantee Act, 2011</strong> covers most eDistrict revenue certificates and fixes a prescribed time limit for them — typically <strong>7–15 working days</strong>. If that limit passes without your certificate being issued, the Act gives you a formal appeal route, and officers who delay without a valid reason can be fined.</p>
+    <p>Most applicants do not know this: timely delivery of these certificates is not a favour, it is a legal guarantee. The <strong>UP Janhit Guarantee Act, 2011</strong> covers most eDistrict revenue certificates and fixes a prescribed time limit for them — 20 days for income, caste and domicile certificates and 30 days for a solvency certificate (Janhit Guarantee list). If that limit passes without your certificate being issued, the Act gives you a formal appeal route, and officers who delay without a valid reason can be fined.</p>
     <h3>The escalation ladder — use it in this order</h3>
     <div class="steps">
       <div class="step">
