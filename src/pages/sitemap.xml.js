@@ -37,7 +37,7 @@ export function GET() {
     'ews-certificate': '2026-11-28',
     'about-us': '2026-11-27',
     'contact-us': '2026-10-22',
-    'privacy-policy': '2026-11-27',
+    'privacy-policy': '2026-12-01',
     'disclaimer': '2026-10-22',
     'editorial-policy': '2026-11-27',
     'document-checklist': '2026-11-28',
