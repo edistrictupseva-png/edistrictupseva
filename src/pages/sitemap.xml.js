@@ -18,6 +18,7 @@ const slugs = [
   'blog/up-scholarship-verification-payment-date',
   'blog/digital-life-certificate-jeevan-pramaan',
   'blog/domicile-certificate-download-verification',
+  'blog/birth-certificate-download-correction',
 ];
 export function GET() {
   // Per-slug lastmod: 2026-10-27 = pages content-edited in this fix round;
@@ -41,7 +42,7 @@ export function GET() {
     'disclaimer': '2026-10-22',
     'editorial-policy': '2026-11-27',
     'document-checklist': '2026-11-28',
-    'blog': '2026-11-30',
+    'blog': '2026-12-02',
     'blog/certificate-print-download-verification': '2026-11-30',
     'blog/esathi-login-forgot-password-otp': '2026-11-28',
     'blog/esathi-download': '2026-11-28',
@@ -55,6 +56,7 @@ export function GET() {
     'blog/up-scholarship-verification-payment-date': '2026-11-28',
     'blog/digital-life-certificate-jeevan-pramaan': '2026-11-28',
     'blog/domicile-certificate-download-verification': '2026-11-30',
+    'blog/birth-certificate-download-correction': '2026-12-02',
   };
   const entries = slugs.flatMap((s) => {
     const lastmod = lastmodBySlug[s];
